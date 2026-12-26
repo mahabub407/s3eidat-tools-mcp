@@ -61,6 +61,7 @@ If the server was started with `--compact`, you will only see `s3eidat_find_tool
 | IDs, regex, cron, timestamps | `id_generate`, `id_inspect`, `regex_test`, `cron_explain`, `time_convert` |
 | Number bases, bytes, CSS units | `base_convert`, `bytes_convert`, `css_units`, `css_clamp` |
 | Web dev bits | `meta_tags_generate`, `useragent_parse`, `gitignore_generate` |
+| Colour contrast (WCAG AA/AAA) | `color_contrast` |
 | Networks and permissions | `subnet_calc`, `ip_in_range`, `chmod_calc`, `http_status` |
 | Money maths | `calc_loan`, `calc_compound_interest`, `calc_percentage`, `calc_discount`, `calc_salary`, `calc_zakat`, `calc_split_bill`, `calc_cash_count`, `calc_fuel_cost` |
 | Work, study, health | `calc_hours`, `calc_gpa`, `calc_bmi`, `calc_sleep` |
