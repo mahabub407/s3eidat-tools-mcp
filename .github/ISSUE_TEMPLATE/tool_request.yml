@@ -1,0 +1,17 @@
+name: Tool idea
+description: Suggest a new tool or an improvement to one
+labels: [enhancement]
+body:
+  - type: textarea
+    id: job
+    attributes:
+      label: What job should it do?
+      description: An example input and the result you want help most.
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Contributing
+      options:
+        - label: I'd like to build this myself

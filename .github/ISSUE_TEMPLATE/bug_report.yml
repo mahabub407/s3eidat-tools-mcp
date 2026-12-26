@@ -1,0 +1,29 @@
+name: Bug report
+description: Something doesn't work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The tool name and its input help most. Please remove private data and don't attach private files.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `npx -y s3eidat-tools-mcp --version`
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: AI app, operating system and Node.js version
+      placeholder: Claude Desktop, Windows 11, Node 22

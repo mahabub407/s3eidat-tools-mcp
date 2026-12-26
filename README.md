@@ -209,6 +209,11 @@ Adding a tool: one file in `src/tools/<group>/…/<slug>.ts` whose default expor
 [`src/registry.ts`](src/registry.ts) (the contract is documented at the top of that file). It is discovered
 automatically. Add a known-answer test in `test/`. Releasing: [RELEASING.md](RELEASING.md).
 
+## Contributing
+
+Bug reports, fixes and new tools are welcome. One file is one tool; [CONTRIBUTING.md](CONTRIBUTING.md) shows how and
+lists ideas to start with.
+
 ## License
 
 MIT © Omar (s3eidat)
