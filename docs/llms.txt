@@ -144,6 +144,7 @@ File inputs: local path or base64. File outputs: written to the given `output` p
 
 ## Everyday & security
 
+- `calendar_event`: Calendar event (.ics)
 - `crypto_file_decrypt`: Decrypt a file (.s3enc) (web: https://s3eidat.github.io/file-encrypt/)
 - `crypto_file_encrypt`: Encrypt a file (.s3enc) (web: https://s3eidat.github.io/file-encrypt/)
 - `crypto_stego_hide`: Hide a message in an image (web: https://s3eidat.github.io/stego-image/)

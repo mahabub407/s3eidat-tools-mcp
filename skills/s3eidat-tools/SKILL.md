@@ -66,6 +66,7 @@ If the server was started with `--compact`, you will only see `s3eidat_find_tool
 | Money maths | `calc_loan`, `calc_compound_interest`, `calc_percentage`, `calc_discount`, `calc_salary`, `calc_zakat`, `calc_split_bill`, `calc_cash_count`, `calc_fuel_cost` |
 | Work, study, health | `calc_hours`, `calc_gpa`, `calc_bmi`, `calc_sleep` |
 | Dates | `calc_age`, `calc_date_diff`, `calc_hijri`, `calc_due_date` |
+| A calendar invite file (.ics) for one event | `calendar_event` |
 | Other maths | `calc_unit_convert`, `calc_fraction`, `calc_stats`, `calc_equation`, `calc_primes`, `calc_roman`, `calc_expression` |
 | Prayer times, qibla, world clock | `prayer_times`, `qibla_direction`, `time_world_clock` |
 | Random picks, dice, teams, Secret Santa | `random_pick`, `random_dice`, `random_teams`, `secret_santa_draw` |
