@@ -1,5 +1,9 @@
 # S3eidat Tools MCP
 
+[![npm](https://img.shields.io/npm/v/s3eidat-tools-mcp)](https://www.npmjs.com/package/s3eidat-tools-mcp)
+[![CI](https://github.com/s3eidat/s3eidat-tools-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/s3eidat/s3eidat-tools-mcp/actions/workflows/ci.yml)
+[![Glama](https://glama.ai/mcp/servers/s3eidat/s3eidat-tools-mcp/badges/score.svg)](https://glama.ai/mcp/servers/s3eidat/s3eidat-tools-mcp)
+
 **The free, private [S3eidat Tools](https://s3eidat.github.io/) as tools your AI assistant can use.**
 PDF, images, text, developer chores, calculators, QR codes and document makers, served by a local
 [MCP](https://modelcontextprotocol.io) server. It runs on your own machine: **your files are never uploaded anywhere**,
@@ -208,6 +212,11 @@ npx @modelcontextprotocol/inspector node dist/index.js
 Adding a tool: one file in `src/tools/<group>/…/<slug>.ts` whose default export is `defineTool({...})` from
 [`src/registry.ts`](src/registry.ts) (the contract is documented at the top of that file). It is discovered
 automatically. Add a known-answer test in `test/`. Releasing: [RELEASING.md](RELEASING.md).
+
+## On Glama
+
+The [Glama listing](https://glama.ai/mcp/servers/s3eidat/s3eidat-tools-mcp) lets you browse the tools and see their quality
+score. If you test the server online there, it runs on Glama's computers, not yours, so don't use private files.
 
 ## Contributing
 
