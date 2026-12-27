@@ -249,8 +249,8 @@ function mdToHtml(src) {
   }
   return html;
 }
-const skillMd = readFileSync(join(root, 'skills/s3eidat-tools/SKILL.md'), 'utf8');
-const installMd = readFileSync(join(root, 'skills/README.md'), 'utf8');
+const skillMd = readFileSync(join(root, 'skills/s3eidat-tools/SKILL.md'), 'utf8').replace(/\r\n/g, '\n');
+const installMd = readFileSync(join(root, 'skills/README.md'), 'utf8').replace(/\r\n/g, '\n');
 writeFileSync(join(root, 'docs/skill.html'), page('Skill', 'A Claude skill that teaches AI assistants to use S3eidat Tools well.', 'skill',
   `<span class="pill">Claude skill</span>${mdToHtml(installMd)}<h2>The skill itself</h2><p class="muted">Source: <a href="https://github.com/s3eidat/s3eidat-tools-mcp/blob/main/skills/s3eidat-tools/SKILL.md">skills/s3eidat-tools/SKILL.md</a></p><div class="card">${mdToHtml(skillMd)}</div>`));
 console.log('docs: index.html, skill.html');
