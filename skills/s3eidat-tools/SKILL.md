@@ -54,7 +54,7 @@ If the server was started with `--compact`, you will only see `s3eidat_find_tool
 | Numbers as words (EN/AR), readability, citations | `text_number_to_words`, `text_readability`, `text_citation` |
 | Escape strings for code, fancy Unicode, Morse, lorem ipsum | `text_escape`, `text_fancy`, `text_morse`, `text_lorem` |
 | Post/SMS length limits | `text_social_count` |
-| JSON / CSV / YAML / XML / SQL / HTML / CSS | `json_format`, `json_query`, `csv_to_json`, `json_to_csv`, `yaml_to_json`, `json_to_yaml`, `xml_format`, `sql_format`, `html_format`, `css_format` |
+| JSON / CSV / YAML / TOML / XML / SQL / HTML / CSS | `json_format`, `json_query`, `csv_to_json`, `json_to_csv`, `yaml_to_json`, `json_to_yaml`, `toml_to_json`, `json_to_toml`, `xml_format`, `sql_format`, `html_format`, `css_format` |
 | XPath over XML, Markdown tables | `xml_query`, `markdown_table`, `markdown_table_parse` |
 | Types from JSON, curl → code | `json_to_types`, `curl_to_code` |
 | Hashes, Base64, URLs, JWT | `hash_compute`, `base64_encode`, `base64_decode`, `url_encode`, `url_decode`, `url_parse`, `jwt_decode` |

@@ -79,11 +79,13 @@ File inputs: local path or base64. File outputs: written to the given `output` p
 - `json_format`: JSON format / minify / validate (web: https://s3eidat.github.io/json-studio/)
 - `json_query`: JSON query (JSONPath) (web: https://s3eidat.github.io/json-studio/)
 - `json_to_csv`: JSON to CSV (web: https://s3eidat.github.io/csv-json/)
+- `json_to_toml`: JSON to TOML
 - `json_to_types`: JSON to types (TypeScript, Go, Python, Zod) (web: https://s3eidat.github.io/json-to-types/)
 - `json_to_yaml`: JSON to YAML (web: https://s3eidat.github.io/yaml-json/)
 - `markdown_table`: Markdown table (web: https://s3eidat.github.io/markdown-table/)
 - `markdown_table_parse`: Markdown table to JSON / CSV (web: https://s3eidat.github.io/markdown-table/)
 - `sql_format`: SQL format / minify (web: https://s3eidat.github.io/sql-format/)
+- `toml_to_json`: TOML to JSON
 - `xml_format`: XML format / minify / validate / to JSON (web: https://s3eidat.github.io/xml-format/)
 - `xml_query`: XML XPath query (web: https://s3eidat.github.io/xml-format/)
 - `yaml_to_json`: YAML to JSON (web: https://s3eidat.github.io/yaml-json/)

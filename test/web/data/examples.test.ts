@@ -18,8 +18,9 @@ describe('data tool examples', async () => {
   const ctx = tempCtx();
   for (const t of tools) {
     it(`${t.name}: metadata`, () => {
-      expect(t.name).toMatch(/^(json|csv|yaml|xml|sql|html|css|curl|markdown)_/);
-      expect(t.description).toContain('Web version: https://s3eidat.github.io/');
+      expect(t.name).toMatch(/^(json|csv|yaml|toml|xml|sql|html|css|curl|markdown)_/);
+      // Tools ported from a website link to it. The TOML tools have no website.
+      if (t.webSlug) expect(t.description).toContain('Web version: https://s3eidat.github.io/');
       expect(t.examples?.length).toBeGreaterThan(0);
       for (const [k, v] of Object.entries(t.inputSchema.shape)) expect((v as { description?: string }).description, `${t.name}.${k}`).toBeTruthy();
     });

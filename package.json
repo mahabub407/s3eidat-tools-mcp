@@ -79,6 +79,7 @@
     "pptxgenjs": "^4.0.1",
     "robots-parser": "^3.0.1",
     "sharp": "^0.35.5",
+    "smol-toml": "^1.9.1",
     "tesseract.js": "^7.0.0",
     "turndown": "^7.2.4",
     "vega": "^6.4.0",
